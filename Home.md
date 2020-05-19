@@ -29,8 +29,6 @@
 * We prepared a short description about the sprint review to demonstrate
 * We discussed about automated testing using Selenium
 * We divided the Sprint Retrospective among 3 of us as we have different ideas regarding it
-* We took screenshot of the burndown chart from Youtrack
-* We calculated the velocity value for sprint 0
 * We decided to meet again on Tuesday to discuss the progress.
 * We created a common google doc file, so that all team member can add details to the file to track updates.
 * Screenshot of this meeting was taken.
