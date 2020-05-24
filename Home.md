@@ -1,5 +1,16 @@
 # Welcome to the progress update
 
+### Meeting 5: Saturday (May 23)
+* We discussed about the implementation of sprint 1
+* We added the user stories for sprint 1 in sprint backlog on youtrack
+* We prepared wireframe and tasks for sprint 1
+* We added acceptance criteria to the wireframe for sprint 1
+* We added the tasks to youtrack
+* We divided tasks between 3 of us to implement the code
+* We tried to discuss the logic helpful for coding some user stories
+* We added the standup meeting points in Github
+* Screenshot of this meeting was taken.
+
 ### Meeting 4: Tuesday (May 19)
 * We discussed the tasks of milestone 5 that we had completed.
 * We prepared the document file for the milestone 5 submission.
