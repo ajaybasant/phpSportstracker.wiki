@@ -1,5 +1,15 @@
 # Welcome to the progress update
 
+### Meeting 6: Tueday (May 26)  
+
+* We experienced few bugs in the testing phase
+* We discussed about the issues and bugs we faced during implementation of code
+* We created the test case document and posted the bugs with bug ID against respective user story in Youtrack
+* Bug ID and bug description was added to Youtrack.
+* We discussed about automated testing using Selenium
+* We added the standup meeting points in Github
+* Screenshot of this meeting was taken.
+
 ### Meeting 5: Saturday (May 23)
 * We discussed about the implementation of sprint 1
 * We added the user stories for sprint 1 in sprint backlog on youtrack
