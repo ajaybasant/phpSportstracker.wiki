@@ -1,5 +1,17 @@
 # Welcome to the progress update
 
+### Meeting 7:  Saturday   (May 30)    
+
+* The code was completed for _ user stories but we had to do refactoring to fine tune few features.
+* During this meeting we discussed about the issues faced and expect to resolve it before final submission.
+* We prepared a short description about the sprint review to demonstrate
+* We tried out Selenium testing and it was working well.
+* Screenshots of successful Selenium testing was taken.
+* We discussed Sprint review and Sprint Retrospective after completing Sprint 0.
+* Milestone document structure and preparation was discussed  
+* We added the standup meeting points in Github
+* Screenshot of this meeting was taken.
+
 ### Meeting 6: Tueday (May 26)  
 
 * We experienced few bugs in the testing phase
