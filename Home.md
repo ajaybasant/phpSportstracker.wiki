@@ -1,5 +1,15 @@
 # Welcome to the progress update
 
+### Meeting 8: Tueday (June 2)    
+
+* We decided to meet one day before to have a demo and practice our presentation 
+* We ticked off the user stories completed in Youtrack. 
+* We finalized the Sprint Retrospective points we have to include in the final document.
+* We calculated the velocity and generated the burndown chart from Youtrack.
+* Final document to submit on moodle was discussed making sure everything is correct.
+* We added the standup meeting points in Github
+* Screenshot of this meeting was taken.
+
 ### Meeting 7:  Saturday   (May 30)    
 
 * The code was completed for _ user stories but we had to do refactoring to fine tune few features.
