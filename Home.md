@@ -2,6 +2,7 @@
 
 ### Meeting 8: Tueday (June 2)    
 
+* We tried rectifying the bugs but we cannot rectify them before the deadline.
 * We decided to meet one day before to have a demo and practice our presentation 
 * We ticked off the user stories completed in Youtrack. 
 * We finalized the Sprint Retrospective points we have to include in the final document.
@@ -17,7 +18,7 @@
 * We prepared a short description about the sprint review to demonstrate
 * We tried out Selenium testing and it was working well.
 * Screenshots of successful Selenium testing was taken.
-* We discussed Sprint review and Sprint Retrospective after completing Sprint 0.
+* We discussed Sprint review and Sprint Retrospective for Sprint 1.
 * Milestone document structure and preparation was discussed  
 * We added the standup meeting points in Github
 * Screenshot of this meeting was taken.
