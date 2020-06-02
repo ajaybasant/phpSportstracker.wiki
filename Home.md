@@ -12,7 +12,7 @@
 
 ### Meeting 7:  Saturday   (May 30)    
 
-* The code was completed for _ user stories but we had to do refactoring to fine tune few features.
+* The code was completed for 7 user stories but we had to do refactoring to fine tune few features.
 * During this meeting we discussed about the issues faced and expect to resolve it before final submission.
 * We prepared a short description about the sprint review to demonstrate
 * We tried out Selenium testing and it was working well.
